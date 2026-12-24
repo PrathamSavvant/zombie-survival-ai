@@ -1,0 +1,62 @@
+{
+  "random": {
+    "win_rate": 0.03333333333333333,
+    "score": -92.9,
+    "turns": 16.9,
+    "supplies": 0.7
+  },
+  "dp": {
+    "win_rate": 1.0,
+    "score": 128.0,
+    "turns": 12.0,
+    "supplies": 2.0
+  },
+  "mc": {
+    "win_rate": 1.0,
+    "score": 126.0,
+    "turns": 14.0,
+    "supplies": 2.0
+  },
+  "sarsa": {
+    "win_rate": 1.0,
+    "score": 126.0,
+    "turns": 14.0,
+    "supplies": 2.0
+  },
+  "q": {
+    "win_rate": 1.0,
+    "score": 126.0,
+    "turns": 14.0,
+    "supplies": 2.0
+  },
+  "dqn": {
+    "win_rate": 1.0,
+    "score": 120.0,
+    "turns": 20.0,
+    "supplies": 2.0
+  },
+  "ddqn": {
+    "win_rate": 1.0,
+    "score": 122.0,
+    "turns": 18.0,
+    "supplies": 2.0
+  },
+  "reinforce": {
+    "win_rate": 1.0,
+    "score": 102.0,
+    "turns": 18.0,
+    "supplies": 1.0
+  },
+  "a2c": {
+    "win_rate": 1.0,
+    "score": 104.0,
+    "turns": 16.0,
+    "supplies": 1.0
+  },
+  "ppo": {
+    "win_rate": 1.0,
+    "score": 108.0,
+    "turns": 12.0,
+    "supplies": 1.0
+  }
+}

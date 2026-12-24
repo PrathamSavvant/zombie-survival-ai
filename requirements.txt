@@ -1,0 +1,5 @@
+gymnasium==1.4.0
+pygame==2.6.1
+numpy==2.4.6
+tensorflow==2.22.1
+matplotlib==3.11.2
